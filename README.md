@@ -21,18 +21,21 @@
 ```bash
 git clone https://github.com/xrbayl/ai-assistant.git
 cd ai-assistant
-2. 安装依赖
+
+### 2. 安装依赖
 bash
 pip install -r requirements.txt
-3. 配置API密钥
-在项目根目录创建 .streamlit/secrets.toml，填入你的密钥：
 
+### 3. 配置API密钥
+在项目根目录创建 .streamlit/secrets.toml，填入你的密钥：
 toml
 DEEPSEEK_API_KEY = "sk-xxx"
 AMAP_API_KEY = "你的高德Key"
-4. 运行应用
+
+### 4. 运行应用
 bash
 streamlit run agent_web_ds.py
+
 🎯 项目亮点
 优化响应速度：通过将 DeepSeek 模型从 deepseek-reasoner 切换为 deepseek-chat，并合并高德 API 调用，响应时间从 20 秒降至 5 秒以内。
 
