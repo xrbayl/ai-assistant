@@ -54,7 +54,7 @@ DeepSeek	大语言模型（deepseek-chat）
 高德地图 API	天气数据来源
 Streamlit	Web 界面，侧边栏实时统计响应时间
 ## 运行截图
-（此处可放一张对话截图，建议上传后替换路径）
+![对话示例](demo.png)
 
 ## 项目亮点
 模型选型优化：从 deepseek-reasoner 切换为 deepseek-chat，减少不必要的内部推理，响应速度提升 75%。
