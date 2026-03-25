@@ -1,4 +1,4 @@
-# 🤖 AI 智能助手 – 基于 LangChain 和 DeepSeek
+# AI 智能助手 – 基于 LangChain 和 DeepSeek
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![LangChain](https://img.shields.io/badge/LangChain-0.3+-green.svg)](https://python.langchain.com/)
@@ -9,7 +9,7 @@
 
 ---
 
-## 🚀 快速开始
+## 快速开始
 
 ### 1. 克隆仓库
 
@@ -32,7 +32,7 @@ streamlit run agent_web_ds.py
 
 浏览器会自动打开 `http://localhost:8501`，即可开始对话。
 
-✨ 核心功能
+## 核心功能
 🌤️ 实时天气
 调用高德地图 API，返回当前温度、湿度、天气状况，以及当天的最高/最低温度。
 
@@ -45,7 +45,7 @@ streamlit run agent_web_ds.py
 ⚡ 快速响应
 通过模型优化和接口合并，平均响应时间从 20 秒降至 5 秒以内。
 
-🛠️ 技术栈
+## 技术栈
 组件	说明
 Python 3.10+	开发语言
 LangChain	Agent 框架，实现工具调用与对话管理
@@ -53,10 +53,10 @@ LangGraph	状态图编排，支持多轮工具循环
 DeepSeek	大语言模型（deepseek-chat）
 高德地图 API	天气数据来源
 Streamlit	Web 界面，侧边栏实时统计响应时间
-📸 运行截图
+## 运行截图
 （此处可放一张对话截图，建议上传后替换路径）
 
-🎯 项目亮点
+## 项目亮点
 模型选型优化：从 deepseek-reasoner 切换为 deepseek-chat，减少不必要的内部推理，响应速度提升 75%。
 
 接口合并：高德天气 API 一次请求同时获取实时和预报数据，减少网络开销。
@@ -67,7 +67,7 @@ Streamlit	Web 界面，侧边栏实时统计响应时间
 
 安全配置：API Key 通过 st.secrets 或 .env 管理，不提交到仓库。
 
-🔧 如何添加新工具
+## 如何添加新工具
 项目已预留工具扩展接口，只需三步：
 
 在 tools 列表中添加工具定义（参照 get_weather 的格式）。
